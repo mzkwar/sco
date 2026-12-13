@@ -1,0 +1,182 @@
+{
+  "entities": {
+    "School": {
+      "title": "School FTTH Record",
+      "description": "Official Al-Batha school FTTH connection record with coordinates, zone, FAT, status, notes, and up to 2 photos.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "serial": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "stage": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "gender": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "neighborhood": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "coordinates": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "principal": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "zone": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "fat": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "status": {
+          "type": "string",
+          "enum": ["completed", "in_progress", "pending"]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "photos": {
+          "type": "array",
+          "description": "Up to 2 uploaded photo URLs stored under /uploads/"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "id",
+        "serial",
+        "name",
+        "stage",
+        "gender",
+        "neighborhood",
+        "coordinates",
+        "phone",
+        "principal",
+        "zone",
+        "fat",
+        "status",
+        "notes",
+        "photos",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "Admin User",
+      "description": "Authorized admin UID allowed to manage schools and upload photos.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "addedBy": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": ["uid", "email", "addedAt", "addedBy"]
+    },
+    "SeedMeta": {
+      "title": "Seed Metadata",
+      "description": "Guards one-time seeding of initial school dataset.",
+      "type": "object",
+      "properties": {
+        "seeded": {
+          "type": "boolean"
+        },
+        "version": {
+          "type": "integer"
+        },
+        "seededAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seededBy": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": ["seeded", "version", "seededAt", "seededBy"]
+    },
+    "ConnectionTest": {
+      "title": "Connection Check Document",
+      "description": "Lightweight sentinel document used by startup testConnection().",
+      "type": "object",
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/schools/{schoolId}": {
+      "schema": {
+        "$ref": "#/entities/School"
+      },
+      "description": "Publicly readable FTTH school directory; writes restricted strictly to verified Admins."
+    },
+    "/admins/{adminUid}": {
+      "schema": {
+        "$ref": "#/entities/AdminUser"
+      },
+      "description": "Authorized admin documents for RBAC verification."
+    },
+    "/meta/{metaId}": {
+      "schema": {
+        "$ref": "#/entities/SeedMeta"
+      },
+      "description": "System metadata and one-time seeding guard."
+    },
+    "/test/{docId}": {
+      "schema": {
+        "$ref": "#/entities/ConnectionTest"
+      },
+      "description": "Startup Firestore connectivity probe."
+    }
+  }
+}

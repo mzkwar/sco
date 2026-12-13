@@ -1,0 +1,6 @@
+{
+  "name": "مشروع FTTH مدارس قضاء البطحاء",
+  "description": "نظام متكامل لإدارة وعرض بيانات مشروع خدمة الإنترنت المجاني (FTTH) لمدارس قضاء البطحاء مع أرقام Zone و FAT وحالة التنفيذ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

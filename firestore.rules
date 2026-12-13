@@ -1,0 +1,137 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'mzk.old28@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || (
+        isVerifiedUser() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidPhotoUrl(url) {
+      return url is string &&
+        url.size() >= 10 &&
+        url.size() <= 300 &&
+        url.matches('^/uploads/[a-zA-Z0-9._\\-]+$');
+    }
+
+    function isValidPhotosList(photos) {
+      return photos is list &&
+        photos.size() <= 2 &&
+        (photos.size() == 0 || isValidPhotoUrl(photos[0])) &&
+        (photos.size() < 2 || isValidPhotoUrl(photos[1]));
+    }
+
+    function isValidSchool(data, schoolId) {
+      return data.keys().hasAll([
+          'id', 'serial', 'name', 'stage', 'gender', 'neighborhood',
+          'coordinates', 'phone', 'principal', 'zone', 'fat',
+          'status', 'notes', 'photos', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'serial', 'name', 'stage', 'gender', 'neighborhood',
+          'coordinates', 'phone', 'principal', 'zone', 'fat',
+          'status', 'notes', 'photos', 'updatedAt', 'updatedBy'
+        ]) &&
+        data.id == schoolId &&
+        isValidId(data.id) &&
+        data.serial is int && data.serial >= 1 && data.serial <= 10000 &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 160 &&
+        data.stage is string && data.stage.size() <= 60 &&
+        data.gender is string && data.gender.size() <= 40 &&
+        data.neighborhood is string && data.neighborhood.size() <= 100 &&
+        data.coordinates is string && data.coordinates.size() <= 80 &&
+        data.phone is string && data.phone.size() <= 40 &&
+        data.principal is string && data.principal.size() <= 120 &&
+        data.zone is string && data.zone.size() <= 40 &&
+        data.fat is string && data.fat.size() <= 40 &&
+        data.status in ['completed', 'in_progress', 'pending'] &&
+        data.notes is string && data.notes.size() <= 500 &&
+        isValidPhotosList(data.photos) &&
+        data.updatedAt is timestamp && data.updatedAt == request.time &&
+        (!('updatedBy' in data) || (data.updatedBy is string && data.updatedBy.size() <= 160));
+    }
+
+    function isValidAdminDoc(data, adminUid) {
+      return data.keys().hasAll(['uid', 'email', 'addedAt', 'addedBy']) &&
+        data.keys().hasOnly(['uid', 'email', 'displayName', 'addedAt', 'addedBy']) &&
+        data.uid == adminUid &&
+        isValidId(data.uid) &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 160 &&
+        (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120)) &&
+        data.addedAt is timestamp && data.addedAt == request.time &&
+        data.addedBy is string && data.addedBy.size() >= 1 && data.addedBy.size() <= 160;
+    }
+
+    function isValidSeedMeta(data) {
+      return data.keys().hasAll(['seeded', 'version', 'seededAt', 'seededBy']) &&
+        data.keys().hasOnly(['seeded', 'version', 'seededAt', 'seededBy']) &&
+        data.seeded is bool &&
+        data.version is int && data.version >= 1 && data.version <= 1000 &&
+        data.seededAt is timestamp && data.seededAt == request.time &&
+        data.seededBy is string && data.seededBy.size() >= 1 && data.seededBy.size() <= 160;
+    }
+
+    match /schools/{schoolId} {
+      // Public read-only directory view; writes remain strictly restricted to verified Admins
+      allow get: if isValidId(schoolId);
+      allow list: if true;
+
+      allow create: if isAdmin() && isValidId(schoolId) && isValidSchool(incoming(), schoolId);
+      allow update: if isAdmin() && isValidId(schoolId) && isValidSchool(incoming(), schoolId) &&
+        incoming().id == existing().id &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'serial', 'name', 'stage', 'gender', 'neighborhood',
+          'coordinates', 'phone', 'principal', 'zone', 'fat',
+          'status', 'notes', 'photos', 'updatedAt', 'updatedBy'
+        ]);
+      allow delete: if isAdmin() && isValidId(schoolId);
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && (request.auth.uid == adminUid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(adminUid) && isValidAdminDoc(incoming(), adminUid);
+      allow delete: if isAdmin() && isValidId(adminUid);
+    }
+
+    match /meta/{metaId} {
+      allow get: if isAdmin() && isValidId(metaId);
+      allow create, update: if isAdmin() && isValidId(metaId) && isValidSeedMeta(incoming());
+    }
+
+    match /test/{docId} {
+      allow get: if docId == 'connection';
+    }
+  }
+}

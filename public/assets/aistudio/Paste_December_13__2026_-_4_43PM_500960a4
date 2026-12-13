@@ -1,0 +1,2049 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="root_doc">
+	<name>FNS0469.kml</name>
+	<open>1</open>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+	<Schema name="fdt_region" id="fdt_region">
+		<SimpleField type="int" name="id">
+		</SimpleField>
+		<SimpleField type="float" name="fdt#">
+		</SimpleField>
+		<SimpleField type="string" name="designer">
+		</SimpleField>
+		<SimpleField type="string" name="subring_id">
+		</SimpleField>
+		<SimpleField type="string" name="mahalla">
+		</SimpleField>
+		<SimpleField type="string" name="region">
+		</SimpleField>
+		<SimpleField type="string" name="zoneid">
+		</SimpleField>
+		<SimpleField type="string" name="status">
+		</SimpleField>
+		<SimpleField type="string" name="old_id">
+		</SimpleField>
+		<SimpleField type="float" name="old_no">
+		</SimpleField>
+		<SimpleField type="int" name="share">
+		</SimpleField>
+		<SimpleField type="string" name="note">
+		</SimpleField>
+		<SimpleField type="string" name="location">
+		</SimpleField>
+		<SimpleField type="string" name="neighborhood_or_subdistrict">
+		</SimpleField>
+		<SimpleField type="string" name="province">
+		</SimpleField>
+		<SimpleField type="string" name="district_ar">
+		</SimpleField>
+		<SimpleField type="string" name="subdistrict_ar">
+		</SimpleField>
+		<SimpleField type="string" name="mahallah_ar">
+		</SimpleField>
+		<SimpleField type="string" name="neighborhood_ar">
+		</SimpleField>
+		<SimpleField type="int" name="region_users">
+		</SimpleField>
+		<SimpleField type="string" name="new_ex_id">
+		</SimpleField>
+		<SimpleField type="string" name="stage">
+		</SimpleField>
+		<SimpleField type="string" name="zone_type">
+		</SimpleField>
+		<SimpleField type="string" name="complex_name">
+		</SimpleField>
+		<SimpleField type="string" name="editor_user">
+		</SimpleField>
+		<SimpleField type="string" name="reference_zone">
+		</SimpleField>
+		<SimpleField type="string" name="locked_status">
+		</SimpleField>
+	</Schema>
+	<Schema name="op_ab_fat" id="op_ab_fat">
+		<SimpleField type="string" name="Name">
+		</SimpleField>
+		<SimpleField type="int" name="id">
+		</SimpleField>
+		<SimpleField type="string" name="cab_or_olt_id">
+		</SimpleField>
+		<SimpleField type="string" name="installation_date">
+		</SimpleField>
+		<SimpleField type="string" name="contractor">
+		</SimpleField>
+		<SimpleField type="float" name="x_coord">
+		</SimpleField>
+		<SimpleField type="float" name="y_coord">
+		</SimpleField>
+		<SimpleField type="string" name="data_providor">
+		</SimpleField>
+		<SimpleField type="int" name="pole_no">
+		</SimpleField>
+		<SimpleField type="string" name="ab_fdt_id">
+		</SimpleField>
+		<SimpleField type="string" name="activation_status">
+		</SimpleField>
+		<SimpleField type="float" name="fat_no">
+		</SimpleField>
+		<SimpleField type="string" name="data_entry_clerk">
+		</SimpleField>
+		<SimpleField type="string" name="note">
+		</SimpleField>
+		<SimpleField type="string" name="project">
+		</SimpleField>
+		<SimpleField type="float" name="galvanized_u_gard_l_37cm">
+		</SimpleField>
+		<SimpleField type="float" name="s_tray">
+		</SimpleField>
+		<SimpleField type="string" name="province">
+		</SimpleField>
+		<SimpleField type="string" name="executor">
+		</SimpleField>
+		<SimpleField type="string" name="fms_ticket_id">
+		</SimpleField>
+		<SimpleField type="string" name="fat_type">
+		</SimpleField>
+		<SimpleField type="string" name="fdt">
+		</SimpleField>
+		<SimpleField type="string" name="editor_user">
+		</SimpleField>
+		<SimpleField type="string" name="capture_device">
+		</SimpleField>
+		<SimpleField type="string" name="rehabilitation">
+		</SimpleField>
+	</Schema>
+	<gx:CascadingStyle kml:id="__managed_style_04A266F8DF4342DA6B3D_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_04A266F8DF4342DA6B3D_normal">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_04A266F8DF4342DA6B3D">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_04A266F8DF4342DA6B3D_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_04A266F8DF4342DA6B3D_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>https://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>660055aa</color>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>https://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>660055aa</color>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="0F65E6EA144342714D6A">
+		<name>op_ab_fat</name>
+		<Placemark id="14031532A94342714D6A">
+			<name>FAT21-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339661</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.892903</SimpleData>
+					<SimpleData name="y_coord">31.113042</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">21</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">21</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:09)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8929033391517,31.1130416473117,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="254646C6BA4342714D6A">
+			<name>FAT25-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339662</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.894301</SimpleData>
+					<SimpleData name="y_coord">31.112829</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">25</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">25</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:09)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8943005755827,31.1128290471655,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="394C34D9634342714D6A">
+			<name>FAT26-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339663</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.894098</SimpleData>
+					<SimpleData name="y_coord">31.113497</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">26</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">26</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:09)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8940981639344,31.1134967406505,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="43901A98E34342714D6A">
+			<name>FAT28-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339664</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.895865</SimpleData>
+					<SimpleData name="y_coord">31.1126</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">28</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">28</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:09)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8958652442447,31.1126002012801,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5866C4F1B64342714D6A">
+			<name>FAT27-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339665</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.895835</SimpleData>
+					<SimpleData name="y_coord">31.112668</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">27</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">27</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:09)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8958352934458,31.1126676085131,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="6DF6961A0B4342714D6A">
+			<name>FAT30-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339666</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.896544</SimpleData>
+					<SimpleData name="y_coord">31.113608</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">30</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">30</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.896543968279,31.1136076120231,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="7C91858D244342714D6A">
+			<name>FAT29-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339667</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/19</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.896069</SimpleData>
+					<SimpleData name="y_coord">31.112989</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">29</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">29</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8960686893228,31.1129893620641,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="8310E3C5C34342714D6A">
+			<name>FAT8-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339668</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889151</SimpleData>
+					<SimpleData name="y_coord">31.113421</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">8</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">8</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8891513356043,31.1134206418427,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="9FEF7CFB094342714D6A">
+			<name>FAT9-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339669</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889159</SimpleData>
+					<SimpleData name="y_coord">31.113276</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">9</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">9</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8891588350672,31.1132759007286,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="A40F06CE684342714D6A">
+			<name>FAT12-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339670</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889844</SimpleData>
+					<SimpleData name="y_coord">31.11261</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">12</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">12</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8898440265769,31.1126100024128,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="B1640D5A494342714D6A">
+			<name>FAT6-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339671</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.888921</SimpleData>
+					<SimpleData name="y_coord">31.113966</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">6</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">6</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.88892102247819,31.113966421122,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="C3CF2D12EE4342714D6A">
+			<name>FAT2-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339673</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/26</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.88905</SimpleData>
+					<SimpleData name="y_coord">31.114424</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">2</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">2</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8890498909281,31.1144235730005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="DA437BA7AA4342714D6A">
+			<name>FAT4-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339674</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/04</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889456</SimpleData>
+					<SimpleData name="y_coord">31.114714</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">4</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">4</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8894555505199,31.1147137500031,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="E005B9801B4342714D6A">
+			<name>FAT5-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339675</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/04</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889625</SimpleData>
+					<SimpleData name="y_coord">31.114286</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">5</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">5</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8896246692987,31.1142860738968,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="F97C649D0E4342714D6A">
+			<name>FAT11-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339676</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/05</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889611</SimpleData>
+					<SimpleData name="y_coord">31.113132</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">11</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">11</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8896111489064,31.113132094719,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="10367960FF34342714D6A">
+			<name>FAT10-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339677</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/05</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889614</SimpleData>
+					<SimpleData name="y_coord">31.11327</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">10</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">10</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8896136833979,31.113269691261,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="11419B9F8584342714D6A">
+			<name>FAT22-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339678</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.892356</SimpleData>
+					<SimpleData name="y_coord">31.113828</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">22</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">22</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8923564804876,31.1138280891455,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="12B3391B4764342714D6A">
+			<name>FAT14-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339679</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.888267</SimpleData>
+					<SimpleData name="y_coord">31.112376</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">14</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">14</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.88826703478529,31.1123758880201,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="13D215ECA714342714D6A">
+			<name>FAT23-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339680</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.892863</SimpleData>
+					<SimpleData name="y_coord">31.11412</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">23</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">23</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8928628443723,31.1141202367322,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="144D05D1A1A4342714D6A">
+			<name>FAT19-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339681</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.891733</SimpleData>
+					<SimpleData name="y_coord">31.113268</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">19</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">19</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.89173297373979,31.1132683973695,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="154ADE9F66E4342714D6A">
+			<name>FAT15-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339682</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.89111</SimpleData>
+					<SimpleData name="y_coord">31.112971</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">15</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">15</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8911098467603,31.1129707955076,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="16955B602704342714D6A">
+			<name>FAT16-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339683</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.891427</SimpleData>
+					<SimpleData name="y_coord">31.112566</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">16</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">16</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.89142681761351,31.1125664792619,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="177250DE2DE4342714D6A">
+			<name>FAT17-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339684</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.891761</SimpleData>
+					<SimpleData name="y_coord">31.112056</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">17</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">17</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8917611343146,31.1120555162042,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="18A4E6D9E6F4342714D6A">
+			<name>FAT18-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339685</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.892564</SimpleData>
+					<SimpleData name="y_coord">31.112422</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">18</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">18</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.89256409824629,31.1124221820474,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="19E60AC2D0E4342714D6A">
+			<name>FAT20-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339686</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/07</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.892232</SimpleData>
+					<SimpleData name="y_coord">31.11327</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">20</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">20</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:10)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.89223198061501,31.1132702829781,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1AEB89A71AF4342714D6A">
+			<name>FAT3-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339688</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/10/09</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.889797</SimpleData>
+					<SimpleData name="y_coord">31.115061</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">3</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">3</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:11)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8897972546246,31.1150605584389,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1B6723548724342714D6A">
+			<name>FAT13-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339689</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.8892</SimpleData>
+					<SimpleData name="y_coord">31.11258</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">13</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">13</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:11)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.889199907942,31.11258,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1C2325B113E4342714D6A">
+			<name>FAT7-FNS0469</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#op_ab_fat">
+					<SimpleData name="id">339690</SimpleData>
+					<SimpleData name="cab_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="installation_date">2026/09/24</SimpleData>
+					<SimpleData name="contractor">Ayad Isamil</SimpleData>
+					<SimpleData name="x_coord">45.88879</SimpleData>
+					<SimpleData name="y_coord">31.11367</SimpleData>
+					<SimpleData name="data_providor">Muntadhar Sabah</SimpleData>
+					<SimpleData name="pole_no">7</SimpleData>
+					<SimpleData name="activation_status">Active</SimpleData>
+					<SimpleData name="fat_no">7</SimpleData>
+					<SimpleData name="project">LM2</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="fat_type">DHS - FAT Out-Door Box (IP66) with 1:16 SC/APC Splitter</SimpleData>
+					<SimpleData name="fdt">FNS469</SimpleData>
+					<SimpleData name="editor_user">INSERT = arifat (2026-10-18 17:20:11)
+UPDATE = ahalaa (2026-10-29 15:08:05)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>45.8887901636348,31.1136701636348,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="1DB4D00AFAB4342714D6A">
+		<name>fdt_region</name>
+		<Placemark id="1E87058D3974342714D6A">
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fdt_region">
+					<SimpleData name="id">7009</SimpleData>
+					<SimpleData name="fdt#">469</SimpleData>
+					<SimpleData name="subring_id">RNS32</SimpleData>
+					<SimpleData name="zoneid">FNS0469</SimpleData>
+					<SimpleData name="status">Full_Design</SimpleData>
+					<SimpleData name="share">1</SimpleData>
+					<SimpleData name="note">0</SimpleData>
+					<SimpleData name="location">out of center</SimpleData>
+					<SimpleData name="province">Nasseriya</SimpleData>
+					<SimpleData name="new_ex_id">BATH</SimpleData>
+					<SimpleData name="stage">plan</SimpleData>
+					<SimpleData name="zone_type">Residential</SimpleData>
+					<SimpleData name="editor_user">INSERT = wasmuhamma (2026-09-05 09:15:34)</SimpleData>
+					<SimpleData name="reference_zone">البطحاء</SimpleData>
+					<SimpleData name="locked_status">Not Lock</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<MultiGeometry>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								45.8970957421233,31.1086586891981,0 45.8983506525149,31.1135967105763,0 45.8898417479088,31.117152290019,0 45.889012027933,31.1154400497053,0 45.8890000397193,31.1154153103916,0 45.887760433113,31.1121938635938,0 45.8970957421233,31.1086586891981,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</MultiGeometry>
+		</Placemark>
+	</Folder>
+	<Document id="fat_region">
+		<name>fat_region</name>
+		<Schema name="C:/Users/x69/Desktop/FNS0469.kml" id="fat_region.schema">
+			<SimpleField type="int" name="id">
+			</SimpleField>
+			<SimpleField type="string" name="fat_id">
+			</SimpleField>
+			<SimpleField type="string" name="fdt_id_or_olt_id">
+			</SimpleField>
+			<SimpleField type="float" name="fat">
+			</SimpleField>
+			<SimpleField type="string" name="fat_type">
+			</SimpleField>
+			<SimpleField type="string" name="editor_user">
+			</SimpleField>
+		</Schema>
+		<Style id="s_ylw-pushpin0">
+			<IconStyle>
+				<scale>1.1</scale>
+				<Icon>
+					<href>https://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+				</Icon>
+				<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff000000</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>660055aa</color>
+			</PolyStyle>
+		</Style>
+		<Style id="s_ylw-pushpin_hl0">
+			<IconStyle>
+				<scale>1.3</scale>
+				<Icon>
+					<href>https://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+				</Icon>
+				<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff000000</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>660055aa</color>
+			</PolyStyle>
+		</Style>
+		<StyleMap id="m_ylw-pushpin0">
+			<Pair>
+				<key>normal</key>
+				<styleUrl>#s_ylw-pushpin0</styleUrl>
+			</Pair>
+			<Pair>
+				<key>highlight</key>
+				<styleUrl>#s_ylw-pushpin_hl0</styleUrl>
+			</Pair>
+		</StyleMap>
+		<Placemark id="fat_region.1">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417362</SimpleData>
+					<SimpleData name="fat_id">FAT1-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">1</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.889230932948,31.1153016007106,0 45.8890205622161,31.1153841965988,0 45.8889552247194,31.1152122851471,0 45.8888593932695,31.1149601401381,0 45.8887813311166,31.1147547484606,0 45.8886771152762,31.11448054303,0 45.8885876671843,31.1142451934663,0 45.8884906949514,31.1139900469088,0 45.8886737262889,31.1139391584637,0 45.889230932948,31.1153016007106,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.2">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417363</SimpleData>
+					<SimpleData name="fat_id">FAT2-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">2</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.88882457695041,31.1138972172545,0 45.88893538162671,31.1141459022658,0 45.88902527183271,31.1143476477847,0 45.88913943828949,31.1146031735736,0 45.8892356662269,31.1148185055642,0 45.8893455047591,31.1150642943697,0 45.8894186217034,31.1152279102343,0 45.889230932948,31.1153016007106,0 45.8886737262889,31.1139391584637,0 45.88882457695041,31.1138972172545,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.3">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417364</SimpleData>
+					<SimpleData name="fat_id">FAT3-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">3</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8893670283735,31.1150087327303,0 45.89015768817429,31.1147444546588,0 45.89018260094051,31.1149073615952,0 45.8897913493746,31.1150714431221,0 45.8894577558004,31.1152113442697,0 45.8893670283735,31.1150087327303,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.4">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417365</SimpleData>
+					<SimpleData name="fat_id">FAT4-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">4</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8892832692691,31.1148202373517,0 45.88926732029559,31.1147848877611,0 45.88919555847431,31.1146253947278,0 45.890106153876,31.1143256795828,0 45.8901188645575,31.1144926882835,0 45.8901247561559,31.1145291090738,0 45.89015768817429,31.1147444546588,0 45.8893670283735,31.1150087327303,0 45.8892832692691,31.1148202373517,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.5">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417366</SimpleData>
+					<SimpleData name="fat_id">FAT5-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">5</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.889118185491,31.1144505544281,0 45.8891021174953,31.1144143121711,0 45.889001235075,31.1141901290149,0 45.8900407699271,31.1138665257928,0 45.89008387203361,31.11408473972561,0 45.89009065629829,31.1141220531823,0 45.890106153876,31.1143256795828,0 45.88919555847431,31.1146253947278,0 45.889118185491,31.1144505544281,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.6">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417367</SimpleData>
+					<SimpleData name="fat_id">FAT6-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">6</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.88888359275359,31.1139287016339,0 45.8892424862508,31.11381253463439,0 45.8894708468248,31.1137386186597,0 45.8896838741112,31.1136696230839,0 45.8899828221938,31.1135731525953,0 45.8900407699271,31.1138665257928,0 45.889001235075,31.1141901290149,0 45.88888359275359,31.1139287016339,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.7">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417368</SimpleData>
+					<SimpleData name="fat_id">FAT7-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">7</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8888696671573,31.1138933520434,0 45.8888123122714,31.113765148312,0 45.8887148725596,31.1135473441189,0 45.8886082563226,31.1133090279024,0 45.8884948278704,31.1130554845365,0 45.8884090512801,31.1128637505846,0 45.8886409102078,31.112793330621,0 45.8890987526695,31.1138184405134,0 45.8888696671573,31.1138933520434,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.8">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417369</SimpleData>
+					<SimpleData name="fat_id">FAT8-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">8</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8886409102078,31.112793330621,0 45.8888411018316,31.1127325286196,0 45.8889210999193,31.112909441509,0 45.88903559458529,31.1131635799305,0 45.8891350466855,31.1133848609143,0 45.88922416147999,31.1135807165724,0 45.8893020747754,31.1137519536811,0 45.8890987526695,31.1138184405134,0 45.8886409102078,31.112793330621,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.9">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417370</SimpleData>
+					<SimpleData name="fat_id">FAT9-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">9</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8895700861324,31.1136672519899,0 45.8893413520982,31.1137414202172,0 45.8892900974255,31.1136269180793,0 45.8891848640511,31.113391828365,0 45.88907451616671,31.1131453129156,0 45.8889704062754,31.112912733045,0 45.8888843068868,31.1127203883561,0 45.8891224412325,31.112646152143,0 45.8895700861324,31.1136672519899,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.10">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417371</SimpleData>
+					<SimpleData name="fat_id">FAT10-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">10</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8891224412325,31.112646152143,0 45.8893252841025,31.1125829177261,0 45.8894519458321,31.1128802094167,0 45.8895533468518,31.1131182109084,0 45.889653239547,31.1133517206731,0 45.8897609053197,31.1136053778534,0 45.8895700861324,31.1136672519899,0 45.8891224412325,31.112646152143,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.11">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417372</SimpleData>
+					<SimpleData name="fat_id">FAT11-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">11</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.889912498467,31.1135561539133,0 45.88980107530911,31.1135918093238,0 45.889704697401,31.1133660384431,0 45.8895927126804,31.1131037076925,0 45.8894796529577,31.1128388586865,0 45.88936563262511,31.1125717593957,0 45.8895692081136,31.1125095020462,0 45.889912498467,31.1135561539133,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.12">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417373</SimpleData>
+					<SimpleData name="fat_id">FAT12-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">12</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.88981660770491,31.1124338424325,0 45.8898969476835,31.1128400949242,0 45.88990728655211,31.1130048999869,0 45.88991679616469,31.1131621450062,0 45.8899221208768,31.1132340286192,0 45.8899326173987,31.1132938269868,0 45.88997514526261,31.1135361069386,0 45.889912498467,31.1135561539133,0 45.8895692081136,31.1125095020462,0 45.88981660770491,31.1124338424325,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.13">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417374</SimpleData>
+					<SimpleData name="fat_id">FAT13-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">13</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8896942855109,31.1121584337835,0 45.88980562790779,31.1123987606419,0 45.8895281355268,31.112484516932,0 45.8892904803421,31.1125579619287,0 45.8890428750792,31.112634481899,0 45.8888162202895,31.1127045273318,0 45.8886441666231,31.1127576988246,0 45.8884066306811,31.1128311069704,0 45.88830486174081,31.1125934391707,0 45.8896942855109,31.1121584337835,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.14">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417375</SimpleData>
+					<SimpleData name="fat_id">FAT14-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">14</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.88830486174081,31.1125934391707,0 45.8882044837779,31.1123590198134,0 45.8882361176444,31.1123424496928,0 45.8883062309232,31.11231889722781,0 45.8884064624252,31.1122852274438,0 45.8885960964052,31.1122215255637,0 45.8888552936588,31.1121344559763,0 45.88909192344229,31.1120549672574,0 45.889314086514,31.111980338199,0 45.8895724466258,31.1118935498244,0 45.8896942855109,31.1121584337835,0 45.88830486174081,31.1125934391707,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.15">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417376</SimpleData>
+					<SimpleData name="fat_id">FAT15-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">15</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8905743876133,31.1122908563629,0 45.8906856085183,31.1122651281913,0 45.89073571039099,31.112266224758,0 45.8906712911769,31.1121160308671,0 45.8908665822548,31.1120291177778,0 45.8914015989929,31.113034460346,0 45.89120207063549,31.1131421062935,0 45.8909843744777,31.1128076730204,0 45.8909194078108,31.1127078687093,0 45.8908793608239,31.1127211618698,0 45.8906677828383,31.1127638579865,0 45.8905743876133,31.1122908563629,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.16">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417377</SimpleData>
+					<SimpleData name="fat_id">FAT16-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">16</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8908665822548,31.1120291177778,0 45.891068438471,31.1119392829142,0 45.89110820676041,31.1119226458436,0 45.8913190992042,31.1118374854663,0 45.89189960262231,31.1128030634481,0 45.8916376472193,31.1129071118562,0 45.8914015989929,31.113034460346,0 45.8908665822548,31.1120291177778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.17">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417378</SimpleData>
+					<SimpleData name="fat_id">FAT17-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">17</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8914004758048,31.1118081884997,0 45.8915106896499,31.11176440491739,0 45.8915518404391,31.1117479278264,0 45.8918126879845,31.1116437989698,0 45.8923777513371,31.1126179744989,0 45.8922018783676,31.1126916784152,0 45.8921302021766,31.1127145589795,0 45.8919762047492,31.1127764599062,0 45.8914004758048,31.1118081884997,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.18">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417379</SimpleData>
+					<SimpleData name="fat_id">FAT18-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">18</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.89207622448159,31.111538596699,0 45.8922694014004,31.1118806404076,0 45.8923268312394,31.1118968183098,0 45.89401522596841,31.111212147657,0 45.8941480422918,31.1114674510147,0 45.89244063142749,31.112096830638,0 45.89241423933001,31.1121370939368,0 45.8926305307224,31.1125200646896,0 45.8923777513371,31.1126179744989,0 45.8918126879845,31.1116437989698,0 45.89207622448159,31.111538596699,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.19">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417380</SimpleData>
+					<SimpleData name="fat_id">FAT19-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">19</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8920475139546,31.1138822051713,0 45.8919845938412,31.113766835765,0 45.8918670516067,31.1135513120311,0 45.89174778216229,31.1133326213099,0 45.8915616427098,31.1129913187132,0 45.8916450786673,31.11294577547091,0 45.8917403590959,31.1129091025391,0 45.8922497531394,31.1138074610526,0 45.8920475139546,31.1138822051713,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.20">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417381</SimpleData>
+					<SimpleData name="fat_id">FAT20-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">20</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8922497531394,31.1138074610526,0 45.8917403590959,31.1129091025391,0 45.8919216490436,31.1128393249993,0 45.8919997321339,31.11280413918229,0 45.8922302307135,31.112716070587,0 45.8927497852162,31.1136223471581,0 45.89245691415091,31.1137308979116,0 45.8922497531394,31.1138074610526,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.21">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417382</SimpleData>
+					<SimpleData name="fat_id">FAT21-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">21</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8922302307135,31.112716070587,0 45.8926510758282,31.1125555289564,0 45.8931676717735,31.1134676869212,0 45.8927497852162,31.1136223471581,0 45.8922302307135,31.112716070587,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.22">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417383</SimpleData>
+					<SimpleData name="fat_id">FAT22-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">22</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8917316449943,31.1140404076792,0 45.892046174392,31.1139241915885,0 45.8923452525857,31.1138136845939,0 45.8925464454797,31.1137382055953,0 45.89297450523569,31.1135798942393,0 45.8931854833091,31.1135018672245,0 45.89321651097231,31.1135540201052,0 45.8932633825487,31.1137388657584,0 45.89267619596199,31.113957499059,0 45.8926055206438,31.1139795547886,0 45.8918677297504,31.1142704481489,0 45.8917316449943,31.1140404076792,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.23">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417384</SimpleData>
+					<SimpleData name="fat_id">FAT23-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">23</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8926055206438,31.1139795547886,0 45.89267619596199,31.113957499059,0 45.8932633825487,31.1137388657584,0 45.8932779061357,31.1138015812478,0 45.8932548004291,31.1139791651075,0 45.8927971423968,31.1141593896193,0 45.8927295679533,31.1141850196406,0 45.89244845038429,31.1142956889401,0 45.8919895363255,31.114476352488,0 45.8918677297504,31.1142704481489,0 45.8926055206438,31.1139795547886,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.24">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417385</SimpleData>
+					<SimpleData name="fat_id">FAT24-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">24</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8928099494853,31.1143202583185,0 45.892981835486,31.1146070053781,0 45.8928414330237,31.1147915593579,0 45.89267572116839,31.1149982082348,0 45.8925322979964,31.1149503607147,0 45.8928099494853,31.1143202583185,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.25">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417386</SimpleData>
+					<SimpleData name="fat_id">FAT25-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">25</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8932633825487,31.1135526585189,0 45.89311187512939,31.1132825693123,0 45.8937420420179,31.1130342654863,0 45.89380785593599,31.1130102523,0 45.8945746044902,31.1127307918915,0 45.8946662816049,31.1128998637915,0 45.8939304269346,31.1132348166843,0 45.8938754977267,31.1132699066141,0 45.89326735329961,31.1135724019748,0 45.8932633825487,31.1135526585189,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.26">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417387</SimpleData>
+					<SimpleData name="fat_id">FAT26-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">26</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8933211880755,31.1137994769781,0 45.89326735329961,31.1135724019748,0 45.8938754977267,31.1132699066141,0 45.8939304269346,31.1132348166843,0 45.8946662816049,31.1128998637915,0 45.8947623672962,31.1130770660349,0 45.8947859904893,31.1131206321764,0 45.8950158500016,31.1135445415085,0 45.8934806174514,31.1144470969271,0 45.89312178870211,31.1144021008148,0 45.893284905818,31.1140483560654,0 45.8932995983944,31.1139649965648,0 45.8933211880755,31.1137994769781,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.27">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417388</SimpleData>
+					<SimpleData name="fat_id">FAT27-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">27</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8951292864202,31.1125486869101,0 45.89568242625371,31.1123670882069,0 45.8961062509299,31.113165720453,0 45.8961849525339,31.113334273055,0 45.8958968142032,31.1134528913784,0 45.8956317157684,31.1129291893502,0 45.8953453108406,31.1130118077567,0 45.8951292864202,31.1125486869101,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.28">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417389</SimpleData>
+					<SimpleData name="fat_id">FAT28-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">28</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8965119348756,31.1120477480864,0 45.89675050583221,31.1124834491713,0 45.89596597099101,31.1128052382847,0 45.8957198492464,31.1123411905608,0 45.8965119348756,31.1120477480864,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.29">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417390</SimpleData>
+					<SimpleData name="fat_id">FAT29-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">29</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8969705281389,31.1128852749387,0 45.8970808198045,31.11308729234119,0 45.8962824139004,31.1134205672385,0 45.8961864194798,31.11322195809259,0 45.8961664495477,31.11318322852719,0 45.8959817100186,31.1128349132732,0 45.8967751144996,31.11252839187179,0 45.8969705281389,31.1128852749387,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.30">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417391</SimpleData>
+					<SimpleData name="fat_id">FAT30-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">30</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8970808198045,31.11308729234119,0 45.897192307634,31.1132908507138,0 45.89721111630939,31.1133251498288,0 45.8973887808567,31.1136495783853,0 45.8966589104073,31.1139787036247,0 45.8965647896035,31.1137952594175,0 45.8964756233872,31.1136214718466,0 45.8964574232131,31.1135920353415,0 45.8963778667635,31.1136180559208,0 45.8962824139004,31.1134205672385,0 45.8970808198045,31.11308729234119,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="fat_region.31">
+			<styleUrl>#m_ylw-pushpin0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#fat_region.schema">
+					<SimpleData name="id">417392</SimpleData>
+					<SimpleData name="fat_id">FAT31-FNS0469</SimpleData>
+					<SimpleData name="fdt_id_or_olt_id">FNS0469</SimpleData>
+					<SimpleData name="fat">31</SimpleData>
+					<SimpleData name="fat_type">Main</SimpleData>
+					<SimpleData name="editor_user">INSERT = zahahmad (2026-10-11 17:02:31)</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							45.8902139223738,31.1149394120395,0 45.8902332039687,31.1149265576429,0 45.89061097750339,31.1148231949072,0 45.89074517048219,31.1158715566411,0 45.8907171747208,31.1159164253671,0 45.8909636577935,31.1165469010104,0 45.88983250698819,31.1170569782165,0 45.8894524209833,31.1162703904979,0 45.8894376373308,31.1162338899445,0 45.88904202805409,31.1154179017304,0 45.889260286828,31.1153322745348,0 45.88964038343921,31.1151756578646,0 45.89006824574859,31.1149993178891,0 45.8902139223738,31.1149394120395,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+	</Document>
+	<Placemark id="0E58C0F99A4342DA6B1C">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89330934176616</longitude>
+			<latitude>31.11397431573824</latitude>
+			<altitude>8.12192494951946</altitude>
+			<heading>113.6643979292961</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>461.5960759406153</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89202059484921,31.11451232184068,0 45.89330409578751,31.11397662625961,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F6D1E97AE434326562A">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89307774325511</longitude>
+			<latitude>31.11356659304656</latitude>
+			<altitude>7.839880754853286</altitude>
+			<heading>94.66528456981516</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>529.9081098616444</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.8917825583731,31.11402673769303,0 45.89307161174193,31.11357283476341,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09EFAB0B5B4343792B77">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.8920182166723</longitude>
+			<latitude>31.11281803217551</latitude>
+			<altitude>8.137390915675059</altitude>
+			<heading>95.79583260335326</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>603.65237045502</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89291033094699,31.11357546555313,0 45.89252180878723,31.1136858271348,0 45.89202271524081,31.11282319603817,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07B62A047B434423731D">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89159471444839</longitude>
+			<latitude>31.11308688696479</latitude>
+			<altitude>7.847433220307556</altitude>
+			<heading>275.020532512555</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>917.0034547209798</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89208113249543,31.11389692769363,0 45.89164053724519,31.11309151846578,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06C2C38E424347D0EEDA">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.8911891231679</longitude>
+			<latitude>31.11206405988053</latitude>
+			<altitude>9.001394718939309</altitude>
+			<heading>163.8163620061197</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>414.3145149298653</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89161680145434,31.11287647181363,0 45.8911904171142,31.11206853576436,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03C6280B464348CF3CC0">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89070507066221</longitude>
+			<latitude>31.11216360951557</latitude>
+			<altitude>8.755434930005872</altitude>
+			<heading>110.5061783517744</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>390.6841179890034</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89114932018788,31.11308022128909,0 45.89070742449827,31.11216731375646,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="008808CC0B434924EB0F">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89463633687566</longitude>
+			<latitude>31.11276323763899</latitude>
+			<altitude>7.980195037104167</altitude>
+			<heading>99.20619325887</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99965587142805</gx:fovy>
+			<range>463.5565300048621</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89315672040715,31.11328491039226,0 45.8946304151111,31.11276313746302,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0EAB37BC97434D03C58A">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.88934060437315</longitude>
+			<latitude>31.11255172038895</latitude>
+			<altitude>9.064660579344853</altitude>
+			<heading>224.1256048986475</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99999875074944</gx:fovy>
+			<range>555.7431600536074</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.8897855384855,31.11358513931398,0 45.88933665753472,31.11255656093022,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="075207B356434D4F7525">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.88886236915109</longitude>
+			<latitude>31.11273189940303</latitude>
+			<altitude>8.87221995393951</altitude>
+			<heading>195.9923981816718</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>872.2809788107406</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.88932389956212,31.11373620317019,0 45.88885669064462,31.11272474690733,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BF342A33E434D7C12F5">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89706259179685</longitude>
+			<latitude>31.11240440558876</latitude>
+			<altitude>7.519158710667806</altitude>
+			<heading>187.5759966212939</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>487.0465170488023</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.8959871468039,31.11282963454497,0 45.89705670449894,31.11240642356343,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B0A55F604434DEFB058">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89654175125415</longitude>
+			<latitude>31.11360179915682</latitude>
+			<altitude>7.315034603165273</altitude>
+			<heading>359.9999999999709</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>499.9125878742053</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89731165700321,31.11333573123507,0 45.89654618120721,31.1135979014684,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BCA8FF279434E1DB5E4">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.8961772887483</longitude>
+			<latitude>31.11321686560186</latitude>
+			<altitude>7.321927437876436</altitude>
+			<heading>279.6332684548823</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>749.8329797098995</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89730851830545,31.1128165726238,0 45.8961858392289,31.11321937350727,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="079992F49E435766DDE8">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89649643970222</longitude>
+			<latitude>31.11389502270063</latitude>
+			<altitude>7.594601165650669</altitude>
+			<heading>292.102439759358</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>866.9582894729683</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89578082362635,31.11239704164693,0 45.89648800872666,31.11389006806082,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="018FA823B94357A755EF">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.89577180810087</longitude>
+			<latitude>31.11238978544887</latitude>
+			<altitude>8.137302662834724</altitude>
+			<heading>207.7240421755493</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>614.3268138401618</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.8965283,31.1121093,0 45.89577217063005,31.11237952950816,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B26D470A34357DAC270">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.8957557837342</longitude>
+			<latitude>31.11234572017442</latitude>
+			<altitude>7.847162356164061</altitude>
+			<heading>305.3486933567706</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>760.7052207279777</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.895097,31.1125396,0 45.89574668969584,31.11234211470599,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A182E25654357DB07BC">
+		<name>قياس بلا عنوان</name>
+		<LookAt>
+			<longitude>45.8954039378741</longitude>
+			<latitude>31.11323634366311</latitude>
+			<altitude>7.847747282154545</altitude>
+			<heading>344.9129446609859</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>784.9602076163865</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04A266F8DF4342DA6B3D</styleUrl>
+		<LineString>
+			<coordinates>
+				45.89510853005689,31.11254796350704,0 45.89540231558947,31.11322791578848,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>
